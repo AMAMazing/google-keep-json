@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Google Keep Category Downloader",
+  "version": "1.0",
+  "description": "Download notes from a specific Google Keep category as JSON.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://keep.google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://keep.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
